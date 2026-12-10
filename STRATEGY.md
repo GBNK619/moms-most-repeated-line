@@ -23,3 +23,7 @@ then warning, is the rhythm of a real phone call, not a greeting card.
 No generic praise of moms, no English translation that would flatten
 the rhythm, no invented detail. The line is short and spoken, so it
 reads as one thing blurted out rather than a composed sentence.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 64 characters, within the 1-200 gate, one line.
